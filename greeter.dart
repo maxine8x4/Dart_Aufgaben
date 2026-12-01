@@ -17,10 +17,12 @@ void main () {
     int? age;
     while (age == null || age <=0 || age >=150) {
       print ('Age:');
-    String? ageInput = stdin.readLineSync();
+
+      String? ageInput = stdin.readLineSync();
+
       if (ageInput != null) {
-      age = int.tryParse(ageInput);
-    }
+        age = int.tryParse(ageInput);
+      }
     }
     
     String? gender;
@@ -28,7 +30,7 @@ void main () {
     while (gender == null || !possibleValues.contains(gender) ) {
       print ('Gender (m/w/d):');
       gender = stdin.readLineSync();
-      }
+    }
 
   
   String? getTimeOfDay() {
